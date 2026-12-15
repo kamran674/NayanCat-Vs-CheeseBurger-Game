@@ -1,7 +1,7 @@
 # -NayanCat-Vs-CheeseBurger-Game-Using-C-
 A fun and fast-paced terminal-based C++ arcade game built as a final project for an Object-Oriented Programming course. Play as CheeseBurger, dodging falling NyanCats, collecting PowerUps, and surviving through increasing difficulty levels. This game demonstrates key OOP concepts like inheritance, polymorphism, encapsulation, and abstraction.
 
-🚀 Features
+# 🚀 Features
 Two Game Modes: Easy and Hard for varied challenge levels
 
 Object-Oriented Design using abstract base classes and polymorphic behavior
@@ -14,7 +14,7 @@ Score Saving System: Saves and displays top 5 high scores per mode
 
 Pause and Resume functionality
 
-🧱 Technologies Used
+# 🧱 Technologies Used
 C++ (OOP)
 
 Windows Console API
@@ -23,7 +23,7 @@ Windows Console API
 
 ASCII terminal rendering
 
-📂 File Structure
+# 📂 File Structure
 
 header.h – All class definitions (GameObject, Cheeseburger, NyanCat, PowerUp, Game)
 
@@ -31,6 +31,6 @@ defination.cpp – Function implementations
 
 main.cpp – Entry point (main function)
 
-🧑‍💻 Authors
+# Authors
 
 Malik Kamran Ali
